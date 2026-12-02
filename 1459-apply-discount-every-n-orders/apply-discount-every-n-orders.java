@@ -1,4 +1,3 @@
-
 class Cashier {
     int n;
     int discount;
