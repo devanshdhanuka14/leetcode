@@ -1,13 +1,15 @@
 class Solution {
     public int findFinalValue(int[] nums, int original) {
-        Arrays.sort(nums);
-        int ans = original;
+        HashSet<Integer> set = new HashSet<>();
 
-        for(int i = 0; i<nums.length; i++){
-            if(nums[i]==ans){
-                ans=2*nums[i];
-            }
+        for (int i = 0; i < nums.length; i++) {
+            set.add(nums[i]);
         }
-        return ans;
+
+        while (set.contains(original)) {
+            original = original * 2;
+        }
+
+        return original;
     }
 }
