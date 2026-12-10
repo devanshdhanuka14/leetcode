@@ -4,16 +4,17 @@ class Solution {
         int count = 0;
         int sum = 0;
 
-        for(int i = 0; i<banned.length; i++){
+        for (int i = 0; i < banned.length; i++) {
             set.add(banned[i]);
         }
 
-        for(int i = 1; i<=n; i++){
-            if(!set.contains(i)){
-                sum+=i;
-                if(sum<=maxSum){
-                    count++;
+        for (int i = 1; i <= n; i++) {
+            if (!set.contains(i)) {
+                if (sum + i > maxSum) {
+                    break;
                 }
+                sum += i;
+                count++;
             }
         }
         return count;
