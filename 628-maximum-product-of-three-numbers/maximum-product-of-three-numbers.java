@@ -20,9 +20,6 @@ class Solution {
             else if((nums[i])>(tmax)){
                 tmax = nums[i];
             }
-        }
-
-        for(int i = 0; i<n; i++){
             if((nums[i])<(min)){
                 smin = min;
                 min = nums[i];
