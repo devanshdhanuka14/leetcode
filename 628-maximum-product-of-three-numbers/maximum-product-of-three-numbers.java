@@ -28,6 +28,7 @@ class Solution {
                 smin = nums[i];
             }
         }
+        
         return Math.max(min*smin*max,max*smax*tmax);
     }
 }
