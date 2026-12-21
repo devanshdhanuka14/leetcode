@@ -25,7 +25,7 @@ class Solution {
             diff = Math.min(diff,1440-diff);
             min = Math.min(min, diff);
         }
-        min = Math.min(min, 1440-(arr[n-1]-arr[0]));
+        min = Math.min(min, 1440-(arr[n-1]-arr[0]));  // circular time difference between the last and the first elemnt also needs to be checked
 
         return min;
     }
